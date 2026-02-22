@@ -59,6 +59,10 @@ euler_maths.euler_totients(10)
 # [0, 0, 1, 2, 2, 4, 2, 6, 4, 6]
 ```
 
+## Docs
+
+Auto-generated documentation provided by ArtNooijen.
+
 ## Improving Performance at Runtime
 
 The functions using native Python and Numpy are designed to be compatible with the [Numba](https://numba.pydata.org/)'s JIT compiler. The only exception is `primes_iter`, which uses the Bitarray module and is not compatible with Numba.
